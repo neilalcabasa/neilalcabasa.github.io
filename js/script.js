@@ -79,9 +79,9 @@ function initTypingEffect() {
 
     const titles = [
         'QA Automation Engineer',
-        'API Testing Specialist',
-        'Performance Testing Expert',
-        'Automation Framework Developer'
+        'Integration & API Testing Specialist',
+        'Performance Testing (JMeter)',
+        'AI-Assisted QA with Claude Code'
     ];
     
     let titleIndex = 0;

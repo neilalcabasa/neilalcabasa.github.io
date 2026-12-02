@@ -1,6 +1,6 @@
 # Neil Tristan Alcabasa - Portfolio Website
 
-A modern, minimalist portfolio website showcasing my experience as a QA Automation Engineer specializing in API automation and performance testing.
+A modern, minimalist portfolio website showcasing my experience as a QA Automation Engineer specializing in integration & API testing, test automation, performance testing and AI-assisted QA.
 
 ## Features
 

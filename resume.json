@@ -1,0 +1,131 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Neil Tristan Alcabasa",
+    "label": "QA Automation Engineer | Integration & API Testing | Performance Testing | AI-Assisted QA",
+    "image": "https://neilalcabasa.github.io/assets/profile.jpg",
+    "email": "trisalcabasa@gmail.com",
+    "phone": "+63 951 325 3801",
+    "url": "https://neilalcabasa.github.io",
+    "summary": "ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, finance, fintech, e-commerce and entertainment. Specializes in API and third-party integration testing, test automation (Playwright, Appium, Selenium, SoapUI/Groovy, Katalon, Tricentis Tosca) and performance testing with Apache JMeter. Former Subject Matter Expert for API and load testing who trained and mentored QA teams. Currently builds agentic QA workflows with Claude Code (multi-agent orchestration, custom skills, MCP integrations) that write test cases from the backlog, run and automate them across web and Android, and publish defects and progress reports. Part-time Computer Science professor and Cum Laude graduate.",
+    "location": {
+      "city": "Cabuyao City",
+      "region": "Laguna",
+      "countryCode": "PH"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "neil-tristan-alcabasa", "url": "https://linkedin.com/in/neil-tristan-alcabasa" },
+      { "network": "GitHub", "username": "291b6122b", "url": "https://github.com/291b6122b" }
+    ]
+  },
+  "work": [
+    {
+      "name": "FINDERS PH",
+      "position": "QA Automation Engineer",
+      "startDate": "2026-09",
+      "summary": "E-commerce marketplace (storefront, seller centre, CMS and mobile app).",
+      "highlights": [
+        "Designed an agentic QA system in Claude Code: a lead orchestrator that hands work to specialized agents (web and Android automation engineers, web and Android manual QAs, iOS agents and a results publisher), built with custom skills and MCP integrations (Playwright, Google Sheets/Drive, Trello).",
+        "Built reusable skills that generate sprint test-case workbooks from the product backlog, update them when requirements change, and run time-boxed exploratory sessions with screenshot evidence; 6,000+ test cases executed and tracked across 10+ sprints and epics.",
+        "Built Playwright web automation (180+ spec files) for the storefront, seller centre and CMS, and an Appium (WebdriverIO, UiAutomator2) Android suite, so passing manual cases are re-run as automation at no extra effort; regression wired into GitLab CI.",
+        "Logged and retested 300+ defects with screenshot proof, expected vs. actual results and links to the affected stories; set up a git-based results log that feeds the QA Progress Tracker read by PMs and developers.",
+        "Built a test-data seeding tool that prepares the QA environment after each new build, and wrote team rules and how-to guides so any QA engineer on the team can run the system."
+      ]
+    },
+    {
+      "name": "QTech Games",
+      "position": "Integration QA Engineer",
+      "startDate": "2026-02",
+      "endDate": "2026-12",
+      "summary": "iGaming platform, third-party game-provider integrations.",
+      "highlights": [
+        "Owned end-to-end quality assurance for integrations with 20+ third-party game providers.",
+        "Tested and validated 30+ integrations across direct (platform sends requests to providers) and reverse (providers send requests to the platform) workflows, verifying data flow, payload integrity, and compliance with platform and partner specifications.",
+        "Performed API testing across 50+ API endpoints, validating requests, responses and data integrity.",
+        "Created and maintained 100+ test cases covering functional, integration, regression, smoke, sanity, exploratory, negative and data-validation testing.",
+        "Identified and reported 130+ defects (30+ direct and 100+ reverse integration defects); handled defect verification, regression testing, provider coordination and resolution monitoring.",
+        "Used Claude and Gemini for AI-assisted test planning, feature and game-mechanics analysis, test data and scenario generation, API request generation and execution, and API response analysis.",
+        "Used AI browser agents to execute test scenarios while running defect verification and investigation in parallel.",
+        "Tested every sprint and performed production verification; took part in sprint planning, daily stand-ups, retrospectives, backlog refinement and QA story-point estimation in Jira."
+      ]
+    },
+    {
+      "name": "Yondu Inc.",
+      "position": "Automation Engineer",
+      "location": "Taguig, Metro Manila",
+      "startDate": "2025-04",
+      "endDate": "2026-02",
+      "highlights": [
+        "Appointed Subject Matter Expert for API and Load Testing; designed and ran training sessions for the QA team.",
+        "Delivered IFRS 4 & 17 finance testing and SAP validation (S/4, S2P, Ariba; GL/SL and journal entries) for Sun Life Financial.",
+        "Built a macro-enabled Excel tool (VBA + Office Scripts) that replaced Sun Life's legacy inventory system.",
+        "Mentored manual testers in adopting Tricentis Tosca automation, improving test efficiency."
+      ]
+    },
+    {
+      "name": "Yondu Inc.",
+      "position": "Junior QA Engineer",
+      "location": "Taguig, Metro Manila",
+      "startDate": "2022",
+      "endDate": "2025-03",
+      "highlights": [
+        "Automated REST API regression testing (SoapUI + Groovy) for Sun Life's AWS EKS migration.",
+        "Designed and ran JMeter load-testing scripts for CIMB Bank and Kroma Entertainment, finding bottlenecks and improving response times under high transaction volumes.",
+        "Wrote scripts for dynamic JSON extraction and randomized test-data generation.",
+        "Built web and mobile automation with Selenium (Java) + TestNG, Katalon (Groovy) and Appium (Java) for McDo McDelivery, Metrobank, LCC Vessel, Puregold and Velocity.",
+        "Supported regression and UAT testing for GCash (Mynt).",
+        "Contributed to the company's TMMi Level 3 certification and led QA-tool knowledge-sharing sessions."
+      ]
+    },
+    {
+      "name": "Pamantasan ng Cabuyao",
+      "position": "Part-time Professor",
+      "location": "Cabuyao City, Laguna",
+      "startDate": "2024",
+      "highlights": [
+        "Teaches Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Pamantasan ng Cabuyao",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2018",
+      "endDate": "2022",
+      "score": "Cum Laude"
+    }
+  ],
+  "certificates": [
+    { "name": "ISTQB Certified Tester Foundation Level (CTFL)", "issuer": "ISTQB" },
+    { "name": "AWS Partner Accreditation", "issuer": "Amazon Web Services" },
+    { "name": "AWS Technical Essentials", "issuer": "Amazon Web Services" }
+  ],
+  "awards": [
+    { "title": "Rookie Rockstar, QA Automation Bootcamp 2022", "date": "2022", "awarder": "Yondu Inc." },
+    { "title": "Best in OJT" },
+    { "title": "Special Leadership Award" }
+  ],
+  "skills": [
+    { "name": "Test Automation", "keywords": ["Playwright", "Appium (Java, WebdriverIO)", "Selenium WebDriver (Java)", "TestNG", "Katalon Studio", "Tricentis Tosca", "SoapUI"] },
+    { "name": "AI in QA", "keywords": ["Claude Code (multi-agent workflows, custom skills, MCP integrations)", "Claude", "Gemini", "AI browser agents", "Prompt engineering"] },
+    { "name": "API & Performance", "keywords": ["REST API testing", "Postman", "SoapUI", "Apache JMeter", "AWS load testing", "Performance tuning"] },
+    { "name": "CI/CD & Version Control", "keywords": ["GitLab CI", "Git", "GitLab", "Bitbucket"] },
+    { "name": "Languages & Scripting", "keywords": ["Java", "JavaScript", "Groovy", "VBA", "Office Scripts", "Power Query"] },
+    { "name": "Finance & SAP", "keywords": ["IFRS 4 & 17", "SAP S/4", "SAP S2P", "SAP Ariba", "GL/SL validation", "Journal entries"] },
+    { "name": "Web Development & Security", "keywords": ["Vue.js", "Laravel", "Figma", "OWASP", "Burp Suite"] },
+    { "name": "Tools & Methods", "keywords": ["Jira", "Trello", "Agile/Scrum", "Test design", "Risk-based testing", "Regression", "Exploratory", "UAT", "Integration testing", "Defect triage and reporting"] }
+  ],
+  "projects": [
+    {
+      "name": "Waterworks System",
+      "description": "Side project: full-stack web application for waterworks management.",
+      "keywords": ["Vue.js", "Laravel 12"]
+    }
+  ],
+  "meta": {
+    "canonical": "https://neilalcabasa.github.io/resume.json",
+    "lastModified": "2026-12-02"
+  }
+}

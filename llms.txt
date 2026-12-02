@@ -1,0 +1,27 @@
+# Neil Tristan Alcabasa
+
+> ISTQB-certified (CTFL) QA Automation Engineer based in Cabuyao City, Laguna, Philippines, with 4+ years across iGaming, finance, fintech, e-commerce and entertainment. Specializes in API and third-party integration testing, test automation (Playwright, Appium, Selenium, SoapUI/Groovy, Katalon, Tricentis Tosca), performance testing with Apache JMeter, and agentic QA workflows built with Claude Code (multi-agent orchestration, custom skills, MCP integrations). Part-time Computer Science professor and Cum Laude graduate.
+
+Quick facts:
+
+- Current role: QA Automation Engineer at FINDERS PH (e-commerce marketplace), since Sep 2026
+- Previous: Integration QA Engineer at QTech Games (iGaming), Feb 2026 – Dec 2026; Automation Engineer and Junior QA Engineer at Yondu Inc., 2022 – Feb 2026
+- Teaching: Part-time Professor at Pamantasan ng Cabuyao, 2024 – present
+- Certification: ISTQB Certified Tester Foundation Level (CTFL), AWS Partner Accreditation, AWS Technical Essentials
+- Education: BS Computer Science, Cum Laude, Pamantasan ng Cabuyao (2018 – 2022)
+- Core strengths: third-party integration testing, API testing and automation, performance and load testing, Playwright and Appium automation, agentic and AI-assisted QA
+- Contact: trisalcabasa@gmail.com · +63 951 325 3801 · https://linkedin.com/in/neil-tristan-alcabasa · https://github.com/291b6122b
+
+## CV
+
+- [Full CV (Markdown)](https://neilalcabasa.github.io/resume.md): complete work history, skills, certifications and education in plain Markdown
+- [CV (JSON Resume)](https://neilalcabasa.github.io/resume.json): the same CV as structured data following the jsonresume.org schema
+
+## Website
+
+- [Portfolio home page](https://neilalcabasa.github.io/): human-readable portfolio with the same content and schema.org Person data
+
+## Optional
+
+- [LinkedIn](https://linkedin.com/in/neil-tristan-alcabasa)
+- [GitHub](https://github.com/291b6122b)
