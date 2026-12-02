@@ -63,7 +63,7 @@ Replace the placeholder in the hero section with your photo:
 ## Contact
 
 - Email: trisalcabasa@gmail.com
-- LinkedIn: [linkedin.com/in/neil-tristan-alcabasa](https://linkedin.com/in/neil-tristan-alcabasa)
+- LinkedIn: [linkedin.com/in/neil-tristan-alcabasa-291b6122b](https://linkedin.com/in/neil-tristan-alcabasa-291b6122b)
 - GitHub: [github.com/neilalcabasa](https://github.com/neilalcabasa)
 
 ## License

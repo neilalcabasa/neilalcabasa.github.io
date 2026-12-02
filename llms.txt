@@ -5,12 +5,12 @@
 Quick facts:
 
 - Current role: QA Automation Engineer (part-time) at FINDERS PH (e-commerce marketplace), since Sep 2026
-- Previous: Integration QA Engineer at QTech Games (iGaming), Feb 2026 – Dec 2026; Automation Engineer and Junior QA Engineer at Yondu Inc., 2022 – Feb 2026
+- Previous: Integration QA Engineer at GreyTech Services, Inc. for QTech Games (iGaming), Feb 2026 – Dec 2026; Automation Engineer and Junior QA Engineer at Yondu Inc., 2022 – Feb 2026
 - Teaching: Part-time Professor at Pamantasan ng Cabuyao, one semester in 2024
 - Certification: ISTQB Certified Tester Foundation Level (CTFL), AWS Partner Accreditation, AWS Technical Essentials
 - Education: BS Computer Science, Cum Laude, Pamantasan ng Cabuyao (2018 – 2022)
 - Core strengths: third-party integration testing, API testing and automation, performance and load testing, Playwright and Appium automation, agentic and AI-assisted QA
-- Contact: trisalcabasa@gmail.com · +63 951 325 3801 · https://linkedin.com/in/neil-tristan-alcabasa · https://github.com/neilalcabasa
+- Contact: trisalcabasa@gmail.com · +63 951 325 3801 · https://linkedin.com/in/neil-tristan-alcabasa-291b6122b · https://github.com/neilalcabasa
 
 ## CV
 
@@ -23,5 +23,5 @@ Quick facts:
 
 ## Optional
 
-- [LinkedIn](https://linkedin.com/in/neil-tristan-alcabasa)
+- [LinkedIn](https://linkedin.com/in/neil-tristan-alcabasa-291b6122b)
 - [GitHub](https://github.com/neilalcabasa)

@@ -5,7 +5,7 @@
 - Location: Cabuyao City, Laguna, Philippines
 - Email: trisalcabasa@gmail.com
 - Phone: +63 951 325 3801
-- LinkedIn: https://linkedin.com/in/neil-tristan-alcabasa
+- LinkedIn: https://linkedin.com/in/neil-tristan-alcabasa-291b6122b
 - Website: https://neilalcabasa.github.io
 - GitHub: https://github.com/neilalcabasa
 
@@ -39,7 +39,7 @@ ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, fina
 - Logged and retested 300+ defects with screenshot proof, expected vs. actual results and links to the affected stories; set up a git-based results log that feeds the QA Progress Tracker read by PMs and developers.
 - Built a test-data seeding tool that prepares the QA environment after each new build, and wrote team rules and how-to guides so any QA engineer on the team can run the system.
 
-### Integration QA Engineer — QTech Games
+### Integration QA Engineer — GreyTech Services, Inc. (for QTech Games)
 *Feb 2026 – Dec 2026 · iGaming platform, third-party game-provider integrations*
 
 - Owned end-to-end quality assurance for integrations with 20+ third-party game providers.

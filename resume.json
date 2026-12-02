@@ -14,7 +14,7 @@
       "countryCode": "PH"
     },
     "profiles": [
-      { "network": "LinkedIn", "username": "neil-tristan-alcabasa", "url": "https://linkedin.com/in/neil-tristan-alcabasa" },
+      { "network": "LinkedIn", "username": "neil-tristan-alcabasa", "url": "https://linkedin.com/in/neil-tristan-alcabasa-291b6122b" },
       { "network": "GitHub", "username": "neilalcabasa", "url": "https://github.com/neilalcabasa" }
     ]
   },
@@ -33,11 +33,11 @@
       ]
     },
     {
-      "name": "QTech Games",
+      "name": "GreyTech Services, Inc.",
       "position": "Integration QA Engineer",
       "startDate": "2026-02",
       "endDate": "2026-12",
-      "summary": "iGaming platform, third-party game-provider integrations.",
+      "summary": "For QTech Games: iGaming platform, third-party game-provider integrations.",
       "highlights": [
         "Owned end-to-end quality assurance for integrations with 20+ third-party game providers.",
         "Tested and validated 30+ integrations across direct (platform sends requests to providers) and reverse (providers send requests to the platform) workflows, verifying data flow, payload integrity, and compliance with platform and partner specifications.",
