@@ -60,7 +60,7 @@ ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, fina
 - Mentored manual testers in adopting Tricentis Tosca automation, improving test efficiency.
 
 ### Junior QA Engineer — Yondu Inc.
-*2022 – Mar 2025 · Taguig, Metro Manila*
+*Aug 2022 – Mar 2025 · Taguig, Metro Manila*
 
 - Automated REST API regression testing (SoapUI + Groovy) for Sun Life's AWS EKS migration.
 - Designed and ran JMeter load-testing scripts for CIMB Bank and Kroma Entertainment, finding bottlenecks and improving response times under high transaction volumes.
@@ -69,8 +69,8 @@ ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, fina
 - Supported regression and UAT testing for GCash (Mynt).
 - Contributed to the company's TMMi Level 3 certification and led QA-tool knowledge-sharing sessions.
 
-### Part-time Professor — Pamantasan ng Cabuyao
-*2024 (one semester) · Cabuyao City, Laguna*
+### Instructor I (Part-time) — Pamantasan ng Cabuyao
+*Aug 2024 – Dec 2024 · Cabuyao City, Laguna*
 
 - Taught Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications.
 

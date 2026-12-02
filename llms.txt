@@ -5,8 +5,8 @@
 Quick facts:
 
 - Current role: QA Automation Engineer (part-time) at FINDERS PH (e-commerce marketplace), since Sep 2026
-- Previous: Integration QA Engineer at QTech Games (iGaming), Feb 2026 – Dec 2026; Automation Engineer and Junior QA Engineer at Yondu Inc., 2022 – Feb 2026
-- Teaching: Part-time Professor at Pamantasan ng Cabuyao, one semester in 2024
+- Previous: Integration QA Engineer at QTech Games (iGaming), Feb 2026 – Dec 2026; Automation Engineer and Junior QA Engineer at Yondu Inc., Aug 2022 – Feb 2026
+- Teaching: Instructor I (part-time) at Pamantasan ng Cabuyao, Aug 2024 – Dec 2024
 - Certification: ISTQB Certified Tester Foundation Level (CTFL), AWS Partner Accreditation, AWS Technical Essentials
 - Education: BS Computer Science, Cum Laude, Pamantasan ng Cabuyao (2018 – 2022)
 - Core strengths: third-party integration testing, API testing and automation, performance and load testing, Playwright and Appium automation, agentic and AI-assisted QA

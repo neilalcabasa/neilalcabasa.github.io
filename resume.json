@@ -66,7 +66,7 @@
       "name": "Yondu Inc.",
       "position": "Junior QA Engineer",
       "location": "Taguig, Metro Manila",
-      "startDate": "2022",
+      "startDate": "2022-08",
       "endDate": "2025-03",
       "highlights": [
         "Automated REST API regression testing (SoapUI + Groovy) for Sun Life's AWS EKS migration.",
@@ -79,11 +79,10 @@
     },
     {
       "name": "Pamantasan ng Cabuyao",
-      "position": "Part-time Professor",
+      "position": "Instructor I (Part-time)",
       "location": "Cabuyao City, Laguna",
-      "startDate": "2024",
-      "endDate": "2024",
-      "summary": "One semester.",
+      "startDate": "2024-08",
+      "endDate": "2024-12",
       "highlights": [
         "Taught Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications."
       ]
