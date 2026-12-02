@@ -33,11 +33,11 @@
       ]
     },
     {
-      "name": "GreyTech Services, Inc.",
+      "name": "QTech Games",
       "position": "Integration QA Engineer",
       "startDate": "2026-02",
       "endDate": "2026-12",
-      "summary": "For QTech Games: iGaming platform, third-party game-provider integrations.",
+      "summary": "iGaming platform, third-party game-provider integrations.",
       "highlights": [
         "Owned end-to-end quality assurance for integrations with 20+ third-party game providers.",
         "Tested and validated 30+ integrations across direct (platform sends requests to providers) and reverse (providers send requests to the platform) workflows, verifying data flow, payload integrity, and compliance with platform and partner specifications.",
