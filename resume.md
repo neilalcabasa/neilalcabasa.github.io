@@ -7,11 +7,11 @@
 - Phone: +63 951 325 3801
 - LinkedIn: https://linkedin.com/in/neil-tristan-alcabasa
 - Website: https://neilalcabasa.github.io
-- GitHub: https://github.com/291b6122b
+- GitHub: https://github.com/neilalcabasa
 
 ## Professional Summary
 
-ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, finance, fintech, e-commerce and entertainment. Specializes in API and third-party integration testing, test automation (Playwright, Appium, Selenium, SoapUI/Groovy, Katalon, Tricentis Tosca) and performance testing with Apache JMeter. Former Subject Matter Expert for API and load testing who trained and mentored QA teams. Currently builds agentic QA workflows with Claude Code (multi-agent orchestration, custom skills, MCP integrations) that write test cases from the backlog, run and automate them across web and Android, and publish defects and progress reports. Part-time Computer Science professor and Cum Laude graduate.
+ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, finance, fintech, e-commerce and entertainment. Specializes in API and third-party integration testing, test automation (Playwright, Appium, Selenium, SoapUI/Groovy, Katalon, Tricentis Tosca) and performance testing with Apache JMeter. Former Subject Matter Expert for API and load testing who trained and mentored QA teams. In a current part-time role, builds agentic QA workflows with Claude Code (multi-agent orchestration, custom skills, MCP integrations) that write test cases from the backlog, run and automate them across web and Android, and publish defects and progress reports. Former part-time Computer Science professor and Cum Laude graduate.
 
 ## Key Competencies
 
@@ -30,7 +30,7 @@ ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, fina
 
 ## Professional Experience
 
-### QA Automation Engineer — FINDERS PH
+### QA Automation Engineer (Part-time) — FINDERS PH
 *Sep 2026 – Present · E-commerce marketplace (storefront, seller centre, CMS and mobile app)*
 
 - Designed an agentic QA system in Claude Code: a lead orchestrator that hands work to specialized agents (web and Android automation engineers, web and Android manual QAs, iOS agents and a results publisher), built with custom skills and MCP integrations (Playwright, Google Sheets/Drive, Trello).
@@ -70,9 +70,9 @@ ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, fina
 - Contributed to the company's TMMi Level 3 certification and led QA-tool knowledge-sharing sessions.
 
 ### Part-time Professor — Pamantasan ng Cabuyao
-*2024 – Present · Cabuyao City, Laguna*
+*2024 (one semester) · Cabuyao City, Laguna*
 
-- Teaches Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications.
+- Taught Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications.
 
 ## Technical Skills
 

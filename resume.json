@@ -7,7 +7,7 @@
     "email": "trisalcabasa@gmail.com",
     "phone": "+63 951 325 3801",
     "url": "https://neilalcabasa.github.io",
-    "summary": "ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, finance, fintech, e-commerce and entertainment. Specializes in API and third-party integration testing, test automation (Playwright, Appium, Selenium, SoapUI/Groovy, Katalon, Tricentis Tosca) and performance testing with Apache JMeter. Former Subject Matter Expert for API and load testing who trained and mentored QA teams. Currently builds agentic QA workflows with Claude Code (multi-agent orchestration, custom skills, MCP integrations) that write test cases from the backlog, run and automate them across web and Android, and publish defects and progress reports. Part-time Computer Science professor and Cum Laude graduate.",
+    "summary": "ISTQB-certified (CTFL) QA Automation Engineer with 4+ years across iGaming, finance, fintech, e-commerce and entertainment. Specializes in API and third-party integration testing, test automation (Playwright, Appium, Selenium, SoapUI/Groovy, Katalon, Tricentis Tosca) and performance testing with Apache JMeter. Former Subject Matter Expert for API and load testing who trained and mentored QA teams. In a current part-time role, builds agentic QA workflows with Claude Code (multi-agent orchestration, custom skills, MCP integrations) that write test cases from the backlog, run and automate them across web and Android, and publish defects and progress reports. Former part-time Computer Science professor and Cum Laude graduate.",
     "location": {
       "city": "Cabuyao City",
       "region": "Laguna",
@@ -15,13 +15,13 @@
     },
     "profiles": [
       { "network": "LinkedIn", "username": "neil-tristan-alcabasa", "url": "https://linkedin.com/in/neil-tristan-alcabasa" },
-      { "network": "GitHub", "username": "291b6122b", "url": "https://github.com/291b6122b" }
+      { "network": "GitHub", "username": "neilalcabasa", "url": "https://github.com/neilalcabasa" }
     ]
   },
   "work": [
     {
       "name": "FINDERS PH",
-      "position": "QA Automation Engineer",
+      "position": "QA Automation Engineer (Part-time)",
       "startDate": "2026-09",
       "summary": "E-commerce marketplace (storefront, seller centre, CMS and mobile app).",
       "highlights": [
@@ -82,8 +82,10 @@
       "position": "Part-time Professor",
       "location": "Cabuyao City, Laguna",
       "startDate": "2024",
+      "endDate": "2024",
+      "summary": "One semester.",
       "highlights": [
-        "Teaches Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications."
+        "Taught Figma design principles and UI/UX best practices, web security with OWASP standards and Burp Suite, and performance optimization for modern web applications."
       ]
     }
   ],
